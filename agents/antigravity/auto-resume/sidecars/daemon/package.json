@@ -1,0 +1,6 @@
+{
+  "name": "auto-resume-daemon-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Antigravity Auto Resume Sidecar Daemon & Aux-Pane Web UI"
+}

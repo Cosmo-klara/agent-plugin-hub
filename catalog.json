@@ -36,6 +36,16 @@
       "entrypoint": "codex://plugins/codex-artifact-manager@artifact-manager-local/app/open_artifact_manager",
       "platform": "Windows",
       "description": "按项目扫描、预览、去重、手动保留与可恢复隔离候选文件。"
+    },
+    {
+      "agent": "antigravity",
+      "id": "auto-resume",
+      "name": "自动续跑助手",
+      "version": "1.3.2",
+      "path": "agents/antigravity/auto-resume",
+      "entrypoint": "sidecar://auto-resume/daemon/",
+      "platform": "Windows / macOS / Linux",
+      "description": "额度快用完时按刷新时间默认+3分钟创建原会话定时任务，5h额度耗尽中断后自动原会话续跑（自动忽略已归档会话）。"
     }
   ]
 }

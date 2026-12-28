@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "Auto Resume 续跑调度",
+  "description": "5h 额度耗尽自动续跑守护进程 + 原会话持久化定时任务调度器与侧边栏可视化控制台。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "Auto Resume 续跑调度",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Auto Resume 续跑调度"
+      }
+    ]
+  }
+}

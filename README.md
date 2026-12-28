@@ -9,7 +9,7 @@
 | Codex | [归档会话管理](agents/codex/marketplaces/codex-archive-manager-marketplace) | 0.1.3 | 搜索、整理、恢复归档会话 | [指南](agents/codex/) |
 | Codex | [自动续跑](agents/codex/marketplaces/codex-auto-resume-marketplace) | 0.5.4 | 额度刷新后继续原会话 | [指南](agents/codex/) |
 | Codex | [中间产物管理](agents/codex/marketplaces/codex-artifact-manager-marketplace) | 0.2.1 | 扫描、去重、可恢复隔离 | [指南](agents/codex/) |
-| Antigravity | 暂无 | — | 预留分类，等待作者提交 | [投稿指南](agents/antigravity/) |
+| Antigravity | [自动续跑助手](agents/antigravity/auto-resume) | 1.3.2 | 额度刷新+3分钟定时任务与 5h 用完原会话自动续跑 | [指南](agents/antigravity/) |
 
 其他 Agent 应用可按相同结构新增，不要求所有插件都有统一运行方式。
 
