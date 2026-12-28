@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "plugins": [
+    {
+      "agent": "codex",
+      "id": "archive-manager",
+      "name": "归档会话管理",
+      "version": "0.1.3",
+      "marketplace": "archive-manager-local",
+      "selector": "codex-archive-manager@archive-manager-local",
+      "path": "agents/codex/marketplaces/codex-archive-manager-marketplace",
+      "entrypoint": "codex://plugins/codex-archive-manager@archive-manager-local/app/open_archive_manager",
+      "platform": "Windows",
+      "description": "查看、搜索、标记以及明确确认后恢复本机 Codex 归档会话。"
+    },
+    {
+      "agent": "codex",
+      "id": "auto-resume",
+      "name": "自动续跑",
+      "version": "0.5.4",
+      "marketplace": "auto-resume-local",
+      "selector": "codex-auto-resume@auto-resume-local",
+      "path": "agents/codex/marketplaces/codex-auto-resume-marketplace",
+      "entrypoint": "codex://plugins/codex-auto-resume@auto-resume-local/app/open_auto_resume",
+      "platform": "Windows",
+      "description": "额度恢复后向原有会话提交一次续跑指令，继承该会话的配置。"
+    },
+    {
+      "agent": "codex",
+      "id": "artifact-manager",
+      "name": "中间产物管理",
+      "version": "0.2.1",
+      "marketplace": "artifact-manager-local",
+      "selector": "codex-artifact-manager@artifact-manager-local",
+      "path": "agents/codex/marketplaces/codex-artifact-manager-marketplace",
+      "entrypoint": "codex://plugins/codex-artifact-manager@artifact-manager-local/app/open_artifact_manager",
+      "platform": "Windows",
+      "description": "按项目扫描、预览、去重、手动保留与可恢复隔离候选文件。"
+    }
+  ]
+}

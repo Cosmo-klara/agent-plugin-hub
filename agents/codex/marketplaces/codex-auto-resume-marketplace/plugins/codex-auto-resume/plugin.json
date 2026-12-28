@@ -1,0 +1,26 @@
+{
+  "name": "codex-auto-resume",
+  "version": "0.5.4",
+  "description": "Safely continue an existing Codex conversation after quota renewal.",
+  "author": {
+    "name": "Clara"
+  },
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "自动续跑",
+        "shortDescription": "额度恢复后继续原会话",
+        "longDescription": "Codex 侧栏的本机自动续跑：选择原会话、核验额度、一次性安排续跑，查看与取消桌面工具共享的任务。",
+        "developerName": "Clara",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "打开自动续跑管理面板。",
+        "logo": "./assets/app-icon.png",
+        "composerIcon": "./assets/app-icon.png"
+      }
+    }
+  }
+}

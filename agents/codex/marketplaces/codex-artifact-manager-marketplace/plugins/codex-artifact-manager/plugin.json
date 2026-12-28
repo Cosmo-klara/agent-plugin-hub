@@ -1,0 +1,26 @@
+{
+  "name": "codex-artifact-manager",
+  "version": "0.2.1",
+  "description": "Private local artifact inventory, preview and recoverable cleanup.",
+  "author": {
+    "name": "Clara"
+  },
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "中间产物管理",
+        "shortDescription": "查看、查重与可恢复清理项目产物",
+        "longDescription": "本机项目产物管理器：保守扫描、预览、查重、隔离与恢复。默认保护源码、Git 跟踪文件和原始数据。",
+        "developerName": "Clara",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "打开中间产物管理界面。",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}

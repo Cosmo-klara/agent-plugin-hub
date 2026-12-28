@@ -1,0 +1,17 @@
+{
+  "name": "artifact-manager-local",
+  "plugins": [
+    {
+      "name": "codex-artifact-manager",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-artifact-manager"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
