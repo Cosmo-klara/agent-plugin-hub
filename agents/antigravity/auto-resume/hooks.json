@@ -1,0 +1,25 @@
+{
+  "auto-resume-watcher": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python scripts/hook_runner.py",
+        "timeout": 8
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python scripts/hook_runner.py",
+        "timeout": 8
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python scripts/hook_runner.py",
+        "timeout": 8
+      }
+    ]
+  }
+}
