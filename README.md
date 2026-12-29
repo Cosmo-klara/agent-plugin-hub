@@ -1,6 +1,6 @@
 # Agent Plugin Hub
 
-一个供团队私下共享、维护、安装各种 Agent 应用插件的仓库。插件按所属应用归类，每个插件保留独立的版本、说明、依赖与安全边界。
+一个供大家共享、维护、安装各种 Agent 应用插件与独立辅助工具的公开仓库。插件按所属应用归类，每个插件保留独立的版本、说明、依赖与安全边界。
 
 ## 插件目录
 
@@ -13,22 +13,30 @@
 
 其他 Agent 应用可按相同结构新增，不要求所有插件都有统一运行方式。
 
+## 独立工具
+
+| 分类 | 工具 | 版本 | 功能 | 安装 |
+|---|---|---|---|---|
+| 浏览器油猴脚本 | [AutoDL 抢卡脚本](tools/userscripts/autodl-gpu-catcher/) | 1.1.0 | 多任务抢开机、抢新实例、定时及通知 | [指南](tools/userscripts/autodl-gpu-catcher/) |
+
+[浏览全部油猴脚本](tools/userscripts/)。独立工具无需安装进 Agent 宿主。
+
 ## 获取插件
 
-1. 登录 GitHub 并接受仓库拥有者的协作者邀请。
+1. 本仓库公开可查看和下载，无需协作者邀请。
 2. 点击 **Code → Download ZIP** 后完整解压，或用 Git 克隆以便以后获取更新：
 
    ```powershell
    git clone https://github.com/Cosmo-klara/agent-plugin-hub.git
    cd agent-plugin-hub
    ```
-3. 打开目标 Agent 应用的安装指南；例如 [Codex](agents/codex/)。
+3. 打开目标 Agent 应用或辅助工具的安装指南，例如 [Codex](agents/codex/)、[Antigravity](agents/antigravity/) 或 [油猴脚本](tools/userscripts/)。
 4. 更新时保留源码路径，在 Git 仓库中运行 `git pull --ff-only`，然后按对应应用说明重新安装所需版本。
 
 ## 如何贡献
 
-请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [插件提交模板](docs/PLUGIN-TEMPLATE.md)。推荐使用分支 + Pull Request，方便朋友审查依赖、权限以及版本变更。私有仓库仅对已授权成员可见；管理员在 Settings → Collaborators 中邀请具体 GitHub 账号。不要将认证文件、真实会话、密钥、用户数据或项目产物放入仓库。
+请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [插件提交模板](docs/PLUGIN-TEMPLATE.md)。推荐使用分支 + Pull Request，方便朋友审查依赖、权限以及版本变更。公众可下载并通过 Fork + PR 提交贡献；直接推送需要协作者权限。管理员可在 Settings → Collaborators 中邀请具体 GitHub 账号。不要将认证文件、真实会话、密钥、用户数据或项目产物放入仓库。
 
 > 仓库代码是共享的，本地会话与任务数据不是。不要同时在不同设备重复安排同一个自动续跑任务。
 
-目录索引：[catalog.json](catalog.json)。本仓库默认为私有协作，作者自行注明插件许可与依赖；不自动对外发布。
+目录索引：[catalog.json](catalog.json)。仓库公开可读，作者自行注明插件许可与依赖；公开可见不等于统一授予开源许可。

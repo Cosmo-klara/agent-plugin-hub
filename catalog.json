@@ -47,5 +47,17 @@
       "platform": "Windows / macOS / Linux",
       "description": "额度快用完时按刷新时间默认+3分钟创建原会话定时任务，5h额度耗尽中断后自动原会话续跑（自动忽略已归档会话）。"
     }
+  ],
+  "tools": [
+    {
+      "category": "userscript",
+      "id": "autodl-gpu-catcher",
+      "name": "AutoDL 抢卡脚本",
+      "version": "1.1.0",
+      "path": "tools/userscripts/autodl-gpu-catcher",
+      "script": "autodl-helper.user.js",
+      "platform": "支持 Tampermonkey 的浏览器",
+      "description": "多任务抢开机、抢新实例、定时开抢、刷新恢复及可选通知。"
+    }
   ]
 }

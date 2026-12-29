@@ -2,14 +2,14 @@
 
 ## 成员接入
 
-由仓库管理员在 GitHub Settings → Collaborators 邀请朋友的 GitHub 账号。成员接受邀请后即可克隆私有仓库。建议所有改动通过 PR 进入 main，避免彼此覆盖。无需把账号密码、PAT 或本机登录信息分享给其他成员。
+由仓库管理员在 GitHub Settings → Collaborators 邀请朋友的 GitHub 账号。所有人均可克隆公开仓库或 Fork；仅授权协作者可直接推送。建议所有改动通过 PR 进入 main，避免彼此覆盖。无需把账号密码、PAT 或本机登录信息分享给其他成员。
 
 ## 提交新插件
 
 1. `git clone` 本仓库；已有克隆先 `git pull --ff-only`。
 2. 新建分支，例如 `git switch -c add/antigravity/my-plugin`。
-3. 在 `agents/<agent>/` 下加入独立目录和 README（参考 [模板](docs/PLUGIN-TEMPLATE.md)）。Codex 的现有插件各自拥有本地 marketplace，不要随意更换 marketplace 名称或插件 ID。
-4. 更新相应应用的索引与根 README；Codex 插件更新 `catalog.json`，执行 `python tools/validate_catalog.py`。
+3. 在 `agents/<agent>/` 下加入独立目录和 README（参考 [模板](docs/PLUGIN-TEMPLATE.md)）。Codex 的现有插件各自拥有本地 marketplace，不要随意更换 marketplace 名称或插件 ID。独立浏览器脚本放在 `tools/userscripts/<id>/`，不假定所有工具都是 Agent 插件。
+4. 更新相应应用的索引与根 README；所有插件与独立工具更新 `catalog.json`，执行 `python tools/validate_catalog.py`。
 5. 本地测试，明确标注操作系统、应用版本、依赖、实际验证范围、不可逆操作和已知限制。禁止在测试中使用真实私人会话、凭据或项目数据；模拟数据或专用测试会话优先。
 6. `git add` 仅本次文件；`git diff --cached` 核对内容；`git commit -m "Add ..."`；`git push -u origin HEAD`。
 7. 在 GitHub 创建 PR，说明功能、安装方式、验证结果、权限/数据风险与版本号；由成员审查后合并。

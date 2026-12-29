@@ -1,5 +1,5 @@
 """Ensure catalog selectors, versions and local install paths match manifests."""
-import json, pathlib, sys
+import json, pathlib, re, sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def validate():
  data=json.loads((ROOT/"catalog.json").read_text(encoding="utf8"))
@@ -29,5 +29,22 @@ def validate():
         print(f"OK {p['selector']} {p['version']}")
     else:
         assert (dest/"README.md").is_file(),key
- print(f"{len(seen)} catalog entries validated.")
+ tool_keys=set()
+ for t in data.get("tools", []):
+    key=(t["category"],t["id"])
+    assert key not in tool_keys, key
+    tool_keys.add(key)
+    dest=(ROOT/t["path"]).resolve()
+    assert dest.is_relative_to(ROOT) and dest.is_dir(), key
+    assert (dest/"README.md").is_file(), key
+    if t["category"]=="userscript":
+        script=(dest/t["script"]).resolve()
+        assert script.is_relative_to(dest) and script.is_file(), key
+        header=script.read_text(encoding="utf-8-sig").split("// ==/UserScript==",1)[0]
+        assert "// ==UserScript==" in header, key
+        version=re.search(r"^//\s*@version\s+(\S+)\s*$",header,re.M)
+        assert version and version.group(1)==t["version"], key
+        assert script.name.endswith(".user.js"), key
+    print(f"OK tool {t['id']} {t['version']}")
+ print(f"{len(seen)} plugin entries and {len(tool_keys)} standalone tools validated.")
 if __name__=="__main__":validate()
