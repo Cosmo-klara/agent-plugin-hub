@@ -33,6 +33,6 @@
 - [JuntaoTang/AutoDL-GPU-Catcher](https://github.com/JuntaoTang/AutoDL-GPU-Catcher)
 - [Fo-OLLL/autodl-card-helper](https://github.com/Fo-OLLL/autodl-card-helper)
 
-感谢原作者的实现，保留原作者权利及适用许可。转载授权不代表额外授予再分发、修改或商业许可。
+感谢原作者的实现，保留原作者权利及适用许可。**本脚本不适用仓库 MIT 许可**；转载授权不代表额外授予再分发、修改或商业许可。详见 [第三方授权说明](LICENSE-NOTICE.md)。
 
 此次收录进行 Node.js 语法检查及静态隐私检查，未使用真实 AutoDL 账号执行抢卡、开机、关机、创建实例或通知发送测试。

@@ -10,3 +10,7 @@
 入口：codex://plugins/codex-artifact-manager@artifact-manager-local/app/open_artifact_manager
 
 Windows Microsoft Store Codex，Python 3.11+。当前版本包含使用官方 Windows 注册信息识别 Codex 安装位置的兼容修复。
+
+## 许可
+
+原创插件代码采用 [MIT License](LICENSE)；外部依赖及第三方材料保留各自许可。

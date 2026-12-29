@@ -11,7 +11,8 @@
       "path": "agents/codex/marketplaces/codex-archive-manager-marketplace",
       "entrypoint": "codex://plugins/codex-archive-manager@archive-manager-local/app/open_archive_manager",
       "platform": "Windows",
-      "description": "查看、搜索、标记以及明确确认后恢复本机 Codex 归档会话。"
+      "description": "查看、搜索、标记以及明确确认后恢复本机 Codex 归档会话。",
+      "license": "MIT"
     },
     {
       "agent": "codex",
@@ -23,7 +24,8 @@
       "path": "agents/codex/marketplaces/codex-auto-resume-marketplace",
       "entrypoint": "codex://plugins/codex-auto-resume@auto-resume-local/app/open_auto_resume",
       "platform": "Windows",
-      "description": "额度恢复后向原有会话提交一次续跑指令，继承该会话的配置。"
+      "description": "额度恢复后向原有会话提交一次续跑指令，继承该会话的配置。",
+      "license": "MIT"
     },
     {
       "agent": "codex",
@@ -35,7 +37,8 @@
       "path": "agents/codex/marketplaces/codex-artifact-manager-marketplace",
       "entrypoint": "codex://plugins/codex-artifact-manager@artifact-manager-local/app/open_artifact_manager",
       "platform": "Windows",
-      "description": "按项目扫描、预览、去重、手动保留与可恢复隔离候选文件。"
+      "description": "按项目扫描、预览、去重、手动保留与可恢复隔离候选文件。",
+      "license": "MIT"
     },
     {
       "agent": "antigravity",
@@ -45,7 +48,8 @@
       "path": "agents/antigravity/auto-resume",
       "entrypoint": "sidecar://auto-resume/daemon/",
       "platform": "Windows / macOS / Linux",
-      "description": "额度快用完时按刷新时间默认+3分钟创建原会话定时任务，5h额度耗尽中断后自动原会话续跑（自动忽略已归档会话）。"
+      "description": "额度快用完时按刷新时间默认+3分钟创建原会话定时任务，5h额度耗尽中断后自动原会话续跑（自动忽略已归档会话）。",
+      "license": "MIT"
     }
   ],
   "tools": [
@@ -57,7 +61,8 @@
       "path": "tools/userscripts/autodl-gpu-catcher",
       "script": "autodl-helper.user.js",
       "platform": "支持 Tampermonkey 的浏览器",
-      "description": "多任务抢开机、抢新实例、定时开抢、刷新恢复及可选通知。"
+      "description": "多任务抢开机、抢新实例、定时开抢、刷新恢复及可选通知。",
+      "license": "See LICENSE-NOTICE.md (not MIT)"
     }
   ]
 }

@@ -7,7 +7,7 @@
 - **依赖及安装来源**：
   - Python `3.12+`（官方发行版，仅使用标准库，`0` 第三方 pip 依赖）
   - Node.js `18+`（官方发行版，仅使用内置模块与 Antigravity Sidecar 运行时提供的 `sidecar_sdk`，`0` 第三方 npm 依赖）
-- **许可证 / 使用范围**：仓库私有协作共享，作者保留代码版权；本仓库授权成员可安装、审阅与修改。
+- **许可证 / 使用范围**：MIT。原创插件代码可按 MIT 许可使用、修改、分享及商用；保留版权声明和许可文本。外部依赖适用各自原许可。详见本目录 [LICENSE](LICENSE)。
 - **数据访问范围与存储位置**：
   - **状态数据库**：读写 `${PLUGIN_DATA}/auto_resume.db`（默认 `~/.gemini/antigravity/plugin_data/auto-resume/auto_resume.db`，SQLite WAL 模式，仅保存本机任务配置、会话标题/运行态缓存与执行记录）。
   - **会话读取**：通过本机 Antigravity 官方 `product.v1.ConversationService`（`GetConversation`、`ListConversations`）同步未归档会话标题与运行态；在 Sidecar 后台只读尾部（最后 64KB）本地未归档会话的 `transcript.jsonl`（带文件 `mtime_ns`/`size` 缓存），用于兜底捕获 5h 额度耗尽报错。
